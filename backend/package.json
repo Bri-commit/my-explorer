@@ -1,0 +1,17 @@
+{
+  "name": "backend",
+  "version": "1.0.5",
+  "main": "src/index.ts",
+  "dependencies": {
+    "@elysiajs/cors": "^1.4.1",
+    "@prisma/client": "6",
+    "elysia": "^1.4.28",
+    "prisma": "6"
+  },
+  "scripts": {
+    "dev": "bun --watch src/index.ts"
+  },
+  "prisma": {
+  "seed": "bun prisma/seed.ts"
+  }
+}
